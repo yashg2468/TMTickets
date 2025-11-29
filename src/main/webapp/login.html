@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMTickets - Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">TMTickets</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="login.html" class="active">Login / Sign Up</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="auth-container">
+            <!-- Two column layout -->
+            <div class="auth-columns">
+                <!-- Left Column: Login -->
+                <div class="auth-column">
+                    <h2>Login</h2>
+                    <form id="loginForm" class="auth-form">
+                        <label>Username:</label>
+                        <input type="text" id="loginUsername" required>
+                        
+                        <label>Password:</label>
+                        <input type="password" id="loginPassword" required>
+                        
+                        <button type="submit" class="btn-submit">Submit</button>
+                    </form>
+                </div>
+
+                <!-- Right Column: Sign Up -->
+                <div class="auth-column">
+                    <h2>Sign Up</h2>
+                    <form id="signupForm" class="auth-form">
+                        <label>Email:</label>
+                        <input type="email" id="signupEmail" required>
+                        
+                        <label>Username:</label>
+                        <input type="text" id="signupUsername" required>
+                        
+                        <label>Password:</label>
+                        <input type="password" id="signupPassword" required>
+                        
+                        <label>Confirm Password:</label>
+                        <input type="password" id="signupConfirmPassword" required>
+                        
+                        <button type="submit" class="btn-submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

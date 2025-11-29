@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMTickets - Wallet</title>
+    <link rel="stylesheet" href="wallet.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">TMTickets</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="wallet.html" class="active">Wallet</a>
+            <a href="#" id="logoutLink">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>My Wallet</h1>
+        
+        <div class="balance-info">
+            <p><strong>Cash Balance:</strong> $<span id="cashBalance">0.00</span></p>
+            <p><strong>Total Account Value:</strong> $<span id="totalValue">0.00</span></p>
+        </div>
+
+        <div id="portfolioContainer"></div>
+        
+        <div id="emptyMessage" style="display: none;">
+            <p>No tickets in your wallet yet.</p>
+        </div>
+    </div>
+
+    <script src="wallet.js"></script>
+</body>
+</html>
